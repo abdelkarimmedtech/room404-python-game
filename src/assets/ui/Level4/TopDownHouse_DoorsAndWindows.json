@@ -1,0 +1,254 @@
+[
+    {
+        "id": 1,
+        "name": "Front_Stairs_Top",
+        "x": 0,
+        "y": 0,
+        "width": 32,
+        "height": 80,
+        "description": "Top section of front-facing wooden stairs."
+    },
+    {
+        "id": 2,
+        "name": "Front_Stairs_Bottom",
+        "x": 0,
+        "y": 80,
+        "width": 32,
+        "height": 80,
+        "description": "Bottom section of front-facing wooden stairs with side trim."
+    },
+    {
+        "id": 3,
+        "name": "Side_Stairs_Solid",
+        "x": 32,
+        "y": 0,
+        "width": 64,
+        "height": 80,
+        "description": "Solid wooden stairs viewed from the side."
+    },
+    {
+        "id": 4,
+        "name": "Side_Stairs_Railing",
+        "x": 32,
+        "y": 80,
+        "width": 64,
+        "height": 80,
+        "description": "Side-view wooden stairs with detailed railing."
+    },
+    {
+        "id": 5,
+        "name": "Door_Frame_Med_Brown",
+        "x": 96,
+        "y": 0,
+        "width": 32,
+        "height": 48,
+        "description": "Medium brown empty door frame."
+    },
+    {
+        "id": 6,
+        "name": "Door_Closed_Med_Brown",
+        "x": 128,
+        "y": 0,
+        "width": 32,
+        "height": 48,
+        "description": "Medium brown closed door with gold handle."
+    },
+    {
+        "id": 7,
+        "name": "Door_Open_Med_Brown",
+        "x": 160,
+        "y": 0,
+        "width": 32,
+        "height": 48,
+        "description": "Medium brown open door showing interior side."
+    },
+    {
+        "id": 8,
+        "name": "Door_Frame_Dark_Brown",
+        "x": 192,
+        "y": 0,
+        "width": 32,
+        "height": 48,
+        "description": "Dark brown empty door frame."
+    },
+    {
+        "id": 9,
+        "name": "Door_Closed_Dark_Brown",
+        "x": 224,
+        "y": 0,
+        "width": 32,
+        "height": 48,
+        "description": "Dark brown closed door with gold handle."
+    },
+    {
+        "id": 10,
+        "name": "Door_Open_Dark_Brown",
+        "x": 256,
+        "y": 0,
+        "width": 32,
+        "height": 48,
+        "description": "Dark brown open door showing interior side."
+    },
+    {
+        "id": 11,
+        "name": "Window_Square_Med_Brown",
+        "x": 96,
+        "y": 48,
+        "width": 32,
+        "height": 32,
+        "description": "4-pane square window with medium brown trim."
+    },
+    {
+        "id": 12,
+        "name": "Window_Tall_Med_Brown",
+        "x": 128,
+        "y": 48,
+        "width": 32,
+        "height": 32,
+        "description": "2-pane tall window with medium brown trim."
+    },
+    {
+        "id": 13,
+        "name": "Window_Small_Med_Brown",
+        "x": 160,
+        "y": 62,
+        "width": 32,
+        "height": 18,
+        "description": "Short rectangular window with medium brown trim."
+    },
+    {
+        "id": 14,
+        "name": "Window_Square_Dark_Brown",
+        "x": 192,
+        "y": 48,
+        "width": 32,
+        "height": 32,
+        "description": "4-pane square window with dark brown trim."
+    },
+    {
+        "id": 15,
+        "name": "Window_Tall_Dark_Brown",
+        "x": 224,
+        "y": 48,
+        "width": 32,
+        "height": 32,
+        "description": "2-pane tall window with dark brown trim."
+    },
+    {
+        "id": 16,
+        "name": "Window_Small_Dark_Brown",
+        "x": 256,
+        "y": 62,
+        "width": 32,
+        "height": 18,
+        "description": "Short rectangular window with dark brown trim."
+    },
+    {
+        "id": 17,
+        "name": "Door_Frame_Tan",
+        "x": 96,
+        "y": 80,
+        "width": 32,
+        "height": 48,
+        "description": "Tan wooden empty door frame."
+    },
+    {
+        "id": 18,
+        "name": "Door_Closed_Tan",
+        "x": 128,
+        "y": 80,
+        "width": 32,
+        "height": 48,
+        "description": "Tan wooden closed door with silver handle."
+    },
+    {
+        "id": 19,
+        "name": "Door_Open_Tan",
+        "x": 160,
+        "y": 80,
+        "width": 32,
+        "height": 48,
+        "description": "Tan wooden open door."
+    },
+    {
+        "id": 20,
+        "name": "Door_Frame_Beige",
+        "x": 192,
+        "y": 80,
+        "width": 32,
+        "height": 48,
+        "description": "Light beige empty door frame."
+    },
+    {
+        "id": 21,
+        "name": "Door_Closed_Beige",
+        "x": 224,
+        "y": 80,
+        "width": 32,
+        "height": 48,
+        "description": "Light beige closed door with silver handle."
+    },
+    {
+        "id": 22,
+        "name": "Door_Open_Beige",
+        "x": 256,
+        "y": 80,
+        "width": 32,
+        "height": 48,
+        "description": "Light beige open door."
+    },
+    {
+        "id": 23,
+        "name": "Window_Square_Tan",
+        "x": 96,
+        "y": 128,
+        "width": 32,
+        "height": 32,
+        "description": "4-pane square window with tan trim."
+    },
+    {
+        "id": 24,
+        "name": "Window_Tall_Tan",
+        "x": 128,
+        "y": 128,
+        "width": 32,
+        "height": 32,
+        "description": "2-pane tall window with tan trim."
+    },
+    {
+        "id": 25,
+        "name": "Window_Small_Tan",
+        "x": 160,
+        "y": 142,
+        "width": 32,
+        "height": 18,
+        "description": "Short rectangular window with tan trim."
+    },
+    {
+        "id": 26,
+        "name": "Window_Square_Beige",
+        "x": 192,
+        "y": 128,
+        "width": 32,
+        "height": 32,
+        "description": "4-pane square window with beige trim."
+    },
+    {
+        "id": 27,
+        "name": "Window_Tall_Beige",
+        "x": 224,
+        "y": 128,
+        "width": 32,
+        "height": 32,
+        "description": "2-pane tall window with beige trim."
+    },
+    {
+        "id": 28,
+        "name": "Window_Small_Beige",
+        "x": 256,
+        "y": 142,
+        "width": 32,
+        "height": 18,
+        "description": "Short rectangular window with beige trim."
+    }
+]

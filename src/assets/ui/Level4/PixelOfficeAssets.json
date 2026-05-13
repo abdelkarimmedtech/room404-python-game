@@ -1,0 +1,362 @@
+[
+    {
+        "name": "Cloud_Small_0",
+        "x": 158,
+        "y": 2,
+        "width": 49,
+        "height": 23,
+        "description": "A medium-sized fluffy white pixel art cloud."
+    },
+    {
+        "name": "Cloud_Tiny_1",
+        "x": 61,
+        "y": 6,
+        "width": 31,
+        "height": 15,
+        "description": "A small fluffy white pixel art cloud."
+    },
+    {
+        "name": "Cloud_Small_2",
+        "x": 4,
+        "y": 8,
+        "width": 49,
+        "height": 23,
+        "description": "A medium-sized fluffy white pixel art cloud."
+    },
+    {
+        "name": "Cloud_Tiny_3",
+        "x": 214,
+        "y": 17,
+        "width": 31,
+        "height": 15,
+        "description": "A small fluffy white pixel art cloud."
+    },
+    {
+        "name": "Cloud_Tiny_4",
+        "x": 111,
+        "y": 19,
+        "width": 31,
+        "height": 15,
+        "description": "A small fluffy white pixel art cloud."
+    },
+    {
+        "name": "Office_Chair_Red",
+        "x": 6,
+        "y": 41,
+        "width": 11,
+        "height": 22,
+        "description": "Ergonomic office chair in red."
+    },
+    {
+        "name": "Office_Chair_Orange",
+        "x": 19,
+        "y": 41,
+        "width": 11,
+        "height": 22,
+        "description": "Ergonomic office chair in orange."
+    },
+    {
+        "name": "Office_Chair_Lime",
+        "x": 32,
+        "y": 41,
+        "width": 11,
+        "height": 22,
+        "description": "Ergonomic office chair in lime green."
+    },
+    {
+        "name": "Office_Chair_Blue",
+        "x": 45,
+        "y": 41,
+        "width": 11,
+        "height": 22,
+        "description": "Ergonomic office chair in blue."
+    },
+    {
+        "name": "Office_Chair_White",
+        "x": 58,
+        "y": 41,
+        "width": 11,
+        "height": 22,
+        "description": "Ergonomic office chair in white."
+    },
+    {
+        "name": "Office_Chair_Grey",
+        "x": 71,
+        "y": 41,
+        "width": 11,
+        "height": 22,
+        "description": "Ergonomic office chair in grey."
+    },
+    {
+        "name": "Wall_Partition_Grey_Long",
+        "x": 171,
+        "y": 44,
+        "width": 79,
+        "height": 17,
+        "description": "A long grey modular office partition wall."
+    },
+    {
+        "name": "Office_Desk_Small",
+        "x": 85,
+        "y": 47,
+        "width": 26,
+        "height": 16,
+        "description": "Small orange wooden office desk."
+    },
+    {
+        "name": "Office_Desk_Large",
+        "x": 115,
+        "y": 47,
+        "width": 40,
+        "height": 16,
+        "description": "Wide orange wooden office desk."
+    },
+    {
+        "name": "Cubicle_Wall_Grey",
+        "x": 188,
+        "y": 63,
+        "width": 17,
+        "height": 19,
+        "description": "Grey cubicle divider wall."
+    },
+    {
+        "name": "Sofa_Grey",
+        "x": 119,
+        "y": 64,
+        "width": 33,
+        "height": 16,
+        "description": "Modern grey office sofa."
+    },
+    {
+        "name": "Wall_Section_Blue_1",
+        "x": 4,
+        "y": 68,
+        "width": 71,
+        "height": 16,
+        "description": "Top section of a blue modular office wall."
+    },
+    {
+        "name": "Wall_Section_Blue_2",
+        "x": 4,
+        "y": 80,
+        "width": 42,
+        "height": 10,
+        "description": "Middle section of a blue modular office wall."
+    },
+    {
+        "name": "Wall_Section_Blue_3",
+        "x": 4,
+        "y": 91,
+        "width": 71,
+        "height": 16,
+        "description": "Bottom section of a blue modular office wall."
+    },
+    {
+        "name": "Shelf_White_Top",
+        "x": 84,
+        "y": 70,
+        "width": 30,
+        "height": 1,
+        "description": "Minimalist white wall shelf (top tier)."
+    },
+    {
+        "name": "Sofa_Blue",
+        "x": 120,
+        "y": 81,
+        "width": 32,
+        "height": 16,
+        "description": "Modern blue office sofa."
+    },
+    {
+        "name": "Plant_Potted",
+        "x": 170,
+        "y": 66,
+        "width": 15,
+        "height": 19,
+        "description": "A small potted office tree."
+    },
+    {
+        "name": "Door_Frame_Yellow",
+        "x": 188,
+        "y": 63,
+        "width": 17,
+        "height": 19,
+        "description": "Yellow frame for glass partitions."
+    },
+    {
+        "name": "Window_Office_1",
+        "x": 59,
+        "y": 98,
+        "width": 26,
+        "height": 21,
+        "description": "Dark blue office window pane."
+    },
+    {
+        "name": "Window_Office_2",
+        "x": 88,
+        "y": 98,
+        "width": 26,
+        "height": 21,
+        "description": "Dark blue office window pane with sticky note."
+    },
+    {
+        "name": "Sofa_Green",
+        "x": 120,
+        "y": 98,
+        "width": 32,
+        "height": 17,
+        "description": "Modern green office sofa."
+    },
+    {
+        "name": "Digital_Clock",
+        "x": 159,
+        "y": 115,
+        "width": 19,
+        "height": 6,
+        "description": "Wall-mounted digital clock showing 12:00."
+    },
+    {
+        "name": "Character_Male_1",
+        "x": 2,
+        "y": 104,
+        "width": 16,
+        "height": 24,
+        "description": "Male office worker in a grey shirt."
+    },
+    {
+        "name": "Character_Male_2",
+        "x": 19,
+        "y": 104,
+        "width": 18,
+        "height": 24,
+        "description": "Male office worker with brown hair."
+    },
+    {
+        "name": "Character_Male_3",
+        "x": 40,
+        "y": 107,
+        "width": 13,
+        "height": 21,
+        "description": "Male office worker with glasses."
+    },
+    {
+        "name": "Character_Female_1",
+        "x": 4,
+        "y": 132,
+        "width": 17,
+        "height": 23,
+        "description": "Female office worker with red hair."
+    },
+    {
+        "name": "Character_Female_2",
+        "x": 22,
+        "y": 132,
+        "width": 16,
+        "height": 23,
+        "description": "Female office worker with dark hair."
+    },
+    {
+        "name": "Pet_Cat_Black",
+        "x": 65,
+        "y": 129,
+        "width": 17,
+        "height": 14,
+        "description": "A small black cat with green eyes."
+    },
+    {
+        "name": "Pet_Dog_Corgi",
+        "x": 59,
+        "y": 146,
+        "width": 24,
+        "height": 11,
+        "description": "A small orange and white corgi dog."
+    },
+    {
+        "name": "Locker_Tall_Blue",
+        "x": 98,
+        "y": 122,
+        "width": 17,
+        "height": 31,
+        "description": "Tall blue office storage locker."
+    },
+    {
+        "name": "Trash_Can_Green",
+        "x": 116,
+        "y": 145,
+        "width": 10,
+        "height": 13,
+        "description": "Green recycling bin."
+    },
+    {
+        "name": "Trash_Can_Red",
+        "x": 126,
+        "y": 145,
+        "width": 10,
+        "height": 13,
+        "description": "Red disposal bin."
+    },
+    {
+        "name": "Trash_Can_Blue",
+        "x": 136,
+        "y": 145,
+        "width": 10,
+        "height": 13,
+        "description": "Blue recycling bin."
+    },
+    {
+        "name": "Vending_Machine_Snack",
+        "x": 159,
+        "y": 124,
+        "width": 24,
+        "height": 34,
+        "description": "Vending machine filled with snacks."
+    },
+    {
+        "name": "Vending_Machine_Drink",
+        "x": 184,
+        "y": 128,
+        "width": 24,
+        "height": 30,
+        "description": "Cold beverage vending machine."
+    },
+    {
+        "name": "Office_Printer",
+        "x": 233,
+        "y": 108,
+        "width": 16,
+        "height": 19,
+        "description": "Large grey office printer and scanner."
+    },
+    {
+        "name": "Icon_Coffee_Mug",
+        "x": 170,
+        "y": 101,
+        "width": 9,
+        "height": 7,
+        "description": "Pixel art coffee mug."
+    },
+    {
+        "name": "Flag_India",
+        "x": 179,
+        "y": 101,
+        "width": 11,
+        "height": 8,
+        "description": "Small Indian flag icon."
+    },
+    {
+        "name": "Flag_UK",
+        "x": 192,
+        "y": 101,
+        "width": 11,
+        "height": 8,
+        "description": "Small UK flag icon."
+    },
+    {
+        "name": "Flag_USA",
+        "x": 206,
+        "y": 101,
+        "width": 11,
+        "height": 8,
+        "description": "Small USA flag icon."
+    }
+]

@@ -1,0 +1,17 @@
+{
+    "level": 3,
+    "assets": {
+        "hub": "Sprite-0011.png",
+        "neural_link_tower": "part-0010.png",
+        "chemical_station": "part-0006.png",
+        "chem_cyan": "part-0002.png",
+        "chem_green": "part-0003.png",
+        "chem_amber": "part-0005.png",
+        "chem_magenta": "part-0007.png",
+        "circuit_panel": "part-0008.png",
+        "bypass_lever": "part-0009.png",
+        "input_terminal": "part-0012.png",
+        "catalyst_base": "part-0001.png",
+        "catalyst_final": "part-0011.png"
+    }
+}

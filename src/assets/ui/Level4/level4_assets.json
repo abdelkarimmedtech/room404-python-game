@@ -1,0 +1,202 @@
+{
+    "level": 4,
+    "tile_size": 64,
+    "design_grid": {
+        "cols": 8,
+        "rows": 4,
+        "tiles_total": 32,
+        "note": "All level_rect values are aligned to 64x64 grid cells."
+    },
+    "assets": [
+        {
+            "id": "vault",
+            "name": "Door Closed (Dark/Gold)",
+            "description": "Main vault door for final unlock.",
+            "source_sheet": "TopDownHouse_DoorsAndWindows.png",
+            "source_rect": {
+                "x": 256,
+                "y": 0,
+                "w": 32,
+                "h": 64
+            },
+            "asset_file": "TopDownHouse_DoorsAndWindows_Assets/Door_Closed_Dark_Brown.png",
+            "level_rect": {
+                "x": 576,
+                "y": 64,
+                "w": 128,
+                "h": 192
+            }
+        },
+        {
+            "id": "painting",
+            "name": "Office Painting",
+            "description": "Painting puzzle hotspot (assemble/inspect).",
+            "source_sheet": "PixelOffice.png",
+            "source_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 256,
+                "h": 254
+            },
+            "asset_file": "PixelOffice.png",
+            "level_rect": {
+                "x": 768,
+                "y": 128,
+                "w": 128,
+                "h": 128
+            }
+        },
+        {
+            "id": "bookcase",
+            "name": "Bookshelf",
+            "description": "Bookcase interaction proxy for hidden switch/book.",
+            "source_sheet": "TopDownHouse_FurnitureState2.png",
+            "source_rect": {
+                "x": 214,
+                "y": 55,
+                "w": 98,
+                "h": 21
+            },
+            "asset_file": "TopDownHouse_FurnitureState2_Assets/Bookshelf.png",
+            "level_rect": {
+                "x": 896,
+                "y": 320,
+                "w": 96,
+                "h": 96
+            }
+        },
+        {
+            "id": "chess_board",
+            "name": "Dining Table",
+            "description": "Chess puzzle table area.",
+            "source_sheet": "",
+            "source_rect": {
+                "x": 143,
+                "y": 58,
+                "w": 50,
+                "h": 20
+            },
+            "asset_file": "pixel chess_v1.2/boards/board_plain_04.png",
+            "level_rect": {
+                "x": 192,
+                "y": 384,
+                "w": 64,
+                "h": 64
+            }
+        },
+        {
+            "id": "pedestal",
+            "name": "Small Crate",
+            "description": "Center exhibit pedestal for clue item.",
+            "source_sheet": "TopDownHouse_SmallItems.png",
+            "source_rect": {
+                "x": 64,
+                "y": 32,
+                "w": 16,
+                "h": 16
+            },
+            "asset_file": "TopDownHouse_SmallItems_Assets/Small_Crate.png",
+            "level_rect": {
+                "x": 448,
+                "y": 384,
+                "w": 64,
+                "h": 64
+            }
+        },
+        {
+            "id": "window_left",
+            "name": "Window Large (Dark)",
+            "description": "Museum wall window, left.",
+            "source_sheet": "TopDownHouse_DoorsAndWindows.png",
+            "source_rect": {
+                "x": 224,
+                "y": 64,
+                "w": 32,
+                "h": 32
+            },
+            "asset_file": "TopDownHouse_DoorsAndWindows_Assets/Window_Square_Dark_Brown.png",
+            "level_rect": {
+                "x": 512,
+                "y": 64,
+                "w": 64,
+                "h": 64
+            }
+        },
+        {
+            "id": "window_right",
+            "name": "Window Large (Medium)",
+            "description": "Museum wall window, right.",
+            "source_sheet": "TopDownHouse_DoorsAndWindows.png",
+            "source_rect": {
+                "x": 112,
+                "y": 64,
+                "w": 32,
+                "h": 32
+            },
+            "asset_file": "TopDownHouse_DoorsAndWindows_Assets/Window_Square_Med_Brown.png",
+            "level_rect": {
+                "x": 704,
+                "y": 64,
+                "w": 64,
+                "h": 64
+            }
+        },
+        {
+            "id": "painting_alt",
+            "name": "Abstract Painting",
+            "description": "Secondary wall art decor.",
+            "source_sheet": "TopDownHouse_SmallItems.png",
+            "source_rect": {
+                "x": 16,
+                "y": 16,
+                "w": 16,
+                "h": 16
+            },
+            "asset_file": "TopDownHouse_SmallItems_Assets/Abstract_Painting.png",
+            "level_rect": {
+                "x": 896,
+                "y": 128,
+                "w": 64,
+                "h": 64
+            }
+        },
+        {
+            "id": "clock",
+            "name": "Wall Clock",
+            "description": "Clock decor near exhibits.",
+            "source_sheet": "TopDownHouse_SmallItems.png",
+            "source_rect": {
+                "x": 80,
+                "y": 16,
+                "w": 16,
+                "h": 16
+            },
+            "asset_file": "TopDownHouse_SmallItems_Assets/Wall_Clock.png",
+            "level_rect": {
+                "x": 704,
+                "y": 128,
+                "w": 64,
+                "h": 64
+            }
+        },
+        {
+            "id": "plant",
+            "name": "Potted Fern",
+            "description": "Museum interior decor plant.",
+            "source_sheet": "TopDownHouse_FurnitureState2.png",
+            "source_rect": {
+                "x": 212,
+                "y": 81,
+                "w": 18,
+                "h": 24
+            },
+            "asset_file": "TopDownHouse_FurnitureState2_Assets/Potted_Fern.png",
+            "level_rect": {
+                "x": 320,
+                "y": 384,
+                "w": 64,
+                "h": 64
+            }
+        }
+    ]
+}

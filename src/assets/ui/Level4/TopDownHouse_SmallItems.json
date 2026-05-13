@@ -1,0 +1,770 @@
+[
+    {
+        "name": "Purple Crystal",
+        "description": "A floating purple crystal shard.",
+        "position": {
+            "x": 0,
+            "y": 0
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Toilet Paper Roll",
+        "description": "A wall-mounted toilet paper roll.",
+        "position": {
+            "x": 16,
+            "y": 0
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Toilet Paper Roll (Empty)",
+        "description": "A wall-mounted holder with less paper.",
+        "position": {
+            "x": 32,
+            "y": 0
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Pencil Holder",
+        "description": "A purple cup holding pencils.",
+        "position": {
+            "x": 48,
+            "y": 0
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Rubber Duck",
+        "description": "A yellow rubber duck toy.",
+        "position": {
+            "x": 64,
+            "y": 0
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Soap Bar",
+        "description": "A bar of soap.",
+        "position": {
+            "x": 80,
+            "y": 0
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Wall Candle / Sconce",
+        "description": "A mounted candle or torch fixture.",
+        "position": {
+            "x": 96,
+            "y": 0
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Toilet Brush",
+        "description": "A toilet cleaning brush in a holder.",
+        "position": {
+            "x": 112,
+            "y": 0
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Landscape Painting",
+        "description": "A framed painting of a landscape.",
+        "position": {
+            "x": 0,
+            "y": 16
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Abstract Painting",
+        "description": "A framed dark or abstract painting.",
+        "position": {
+            "x": 16,
+            "y": 16
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Paper Sheet",
+        "description": "A blank sheet of white paper.",
+        "position": {
+            "x": 32,
+            "y": 16
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Crumpled Paper",
+        "description": "A crumpled or used piece of paper.",
+        "position": {
+            "x": 48,
+            "y": 16
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Book Stack",
+        "description": "A stack of brown books or folders.",
+        "position": {
+            "x": 64,
+            "y": 16
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Wall Clock",
+        "description": "A round analog wall clock.",
+        "position": {
+            "x": 80,
+            "y": 16
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Small Potted Plant",
+        "description": "A small green seedling in a pot.",
+        "position": {
+            "x": 96,
+            "y": 16
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Flowering Plant",
+        "description": "A potted plant with orange flowers.",
+        "position": {
+            "x": 112,
+            "y": 16
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Dog Bone",
+        "description": "A pinkish bone toy.",
+        "position": {
+            "x": 0,
+            "y": 32
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Ball",
+        "description": "A small brown ball.",
+        "position": {
+            "x": 16,
+            "y": 32
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Pearl / Marble",
+        "description": "A small white spherical object.",
+        "position": {
+            "x": 32,
+            "y": 32
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Wooden Bowl (Empty)",
+        "description": "An empty small wooden bowl.",
+        "position": {
+            "x": 48,
+            "y": 32
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Wooden Bowl (Water)",
+        "description": "A wooden bowl filled with water.",
+        "position": {
+            "x": 64,
+            "y": 32
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Wooden Bowl (Food)",
+        "description": "A wooden bowl filled with pet food.",
+        "position": {
+            "x": 80,
+            "y": 32
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Small Crate",
+        "description": "A small brown storage box.",
+        "position": {
+            "x": 96,
+            "y": 32
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Large Crate",
+        "description": "A large brown storage crate.",
+        "position": {
+            "x": 112,
+            "y": 32
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Open Book",
+        "description": "A book lying open.",
+        "position": {
+            "x": 0,
+            "y": 48
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Closed Book",
+        "description": "A closed brown book.",
+        "position": {
+            "x": 16,
+            "y": 48
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Lit Candle",
+        "description": "A white candle with a flame.",
+        "position": {
+            "x": 32,
+            "y": 48
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Fishbowl",
+        "description": "A round glass bowl with a goldfish.",
+        "position": {
+            "x": 48,
+            "y": 48
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Light Bulb",
+        "description": "A simple light bulb or globe.",
+        "position": {
+            "x": 64,
+            "y": 48
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Vase",
+        "description": "A dark purple decorative vase.",
+        "position": {
+            "x": 80,
+            "y": 48
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Radio",
+        "description": "A small portable radio.",
+        "position": {
+            "x": 96,
+            "y": 48
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Coat Hanger",
+        "description": "A white wire coat hanger.",
+        "position": {
+            "x": 112,
+            "y": 48
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "White Plate",
+        "description": "An empty white dinner plate.",
+        "position": {
+            "x": 0,
+            "y": 64
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Salad Plate",
+        "description": "A plate with green food/salad.",
+        "position": {
+            "x": 16,
+            "y": 64
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Steak Plate",
+        "description": "A plate with a steak.",
+        "position": {
+            "x": 32,
+            "y": 64
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Pasta Plate",
+        "description": "A plate with pasta or stew.",
+        "position": {
+            "x": 48,
+            "y": 64
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Cooking Pot (Empty)",
+        "description": "A dark empty cooking pot.",
+        "position": {
+            "x": 64,
+            "y": 64
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Cooking Pot (Stew)",
+        "description": "A pot filled with brown stew.",
+        "position": {
+            "x": 80,
+            "y": 64
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Cooking Pot (Soup)",
+        "description": "A pot filled with dark soup.",
+        "position": {
+            "x": 96,
+            "y": 64
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Cooking Pot (Rice)",
+        "description": "A pot filled with white rice or porridge.",
+        "position": {
+            "x": 112,
+            "y": 64
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Glass (Empty)",
+        "description": "An empty tall drinking glass.",
+        "position": {
+            "x": 0,
+            "y": 80
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Glass (Water)",
+        "description": "A glass filled with water.",
+        "position": {
+            "x": 16,
+            "y": 80
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Glass (Milk/Coffee)",
+        "description": "A glass filled with a brown beverage.",
+        "position": {
+            "x": 32,
+            "y": 80
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Glass (Juice)",
+        "description": "A glass filled with orange juice.",
+        "position": {
+            "x": 48,
+            "y": 80
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Frying Pan (Empty)",
+        "description": "An empty cast iron skillet.",
+        "position": {
+            "x": 64,
+            "y": 80
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Frying Pan (Cooking)",
+        "description": "A skillet cooking brown food.",
+        "position": {
+            "x": 80,
+            "y": 80
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Frying Pan (Eggs)",
+        "description": "A skillet cooking eggs.",
+        "position": {
+            "x": 96,
+            "y": 80
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Frying Pan (Greens)",
+        "description": "A skillet cooking green vegetables.",
+        "position": {
+            "x": 112,
+            "y": 80
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Wine Glass (Empty)",
+        "description": "An empty stemmed wine glass.",
+        "position": {
+            "x": 0,
+            "y": 96
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Wine Glass (Orange)",
+        "description": "A wine glass with orange liquid.",
+        "position": {
+            "x": 16,
+            "y": 96
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Wine Glass (White)",
+        "description": "A wine glass with white wine.",
+        "position": {
+            "x": 32,
+            "y": 96
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Wine Glass (Red)",
+        "description": "A wine glass with red wine.",
+        "position": {
+            "x": 48,
+            "y": 96
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Mug (Empty)",
+        "description": "An empty white ceramic mug.",
+        "position": {
+            "x": 64,
+            "y": 96
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Mug (Coffee)",
+        "description": "A mug filled with coffee.",
+        "position": {
+            "x": 80,
+            "y": 96
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Mug (Tea)",
+        "description": "A mug filled with green tea.",
+        "position": {
+            "x": 96,
+            "y": 96
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Mug (Purple)",
+        "description": "A mug filled with a purple drink.",
+        "position": {
+            "x": 112,
+            "y": 96
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Jar (White)",
+        "description": "A small jar with a white lid.",
+        "position": {
+            "x": 0,
+            "y": 112
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Jar (Honey)",
+        "description": "A small jar of honey or jam.",
+        "position": {
+            "x": 16,
+            "y": 112
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Jar (Pickles)",
+        "description": "A small jar of green pickles.",
+        "position": {
+            "x": 32,
+            "y": 112
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Jar (Dark)",
+        "description": "A small jar of dark preserves.",
+        "position": {
+            "x": 48,
+            "y": 112
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Apple",
+        "description": "A fresh red apple.",
+        "position": {
+            "x": 64,
+            "y": 112
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Meat Pie",
+        "description": "A baked pie in a dish.",
+        "position": {
+            "x": 80,
+            "y": 112
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Square Cushion",
+        "description": "A brown square cushion or block.",
+        "position": {
+            "x": 96,
+            "y": 112
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    },
+    {
+        "name": "Teapot",
+        "description": "A green ceramic teapot.",
+        "position": {
+            "x": 112,
+            "y": 112
+        },
+        "dimensions": {
+            "width": 16,
+            "height": 16
+        }
+    }
+]
